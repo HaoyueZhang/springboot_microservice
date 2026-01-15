@@ -1,0 +1,4 @@
+"id";"role";"name";"desc"
+1;"USER";"user";"user role"
+2;"ADMIN";"admin";"admin role"
+3;"MANAGER";"manager";"manager role"

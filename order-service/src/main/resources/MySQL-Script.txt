@@ -1,0 +1,10 @@
+CREATE TABLE `order_service`.`Order` (
+  `id` BIGINT NOT NULL AUTO_INCREMENT,
+  `customer_id` VARCHAR(255) NULL,
+  `ProductId` INT NULL,
+  `quantity` INT NULL,
+  `amount` DECIMAL(10,2) NULL,
+  `create_at` TIMESTAMP NULL,
+  `updated` TIMESTAMP NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);

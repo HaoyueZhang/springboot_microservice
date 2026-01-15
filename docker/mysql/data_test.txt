@@ -1,0 +1,276 @@
+data of product-service:
+[
+    {
+        "id": "6917697237026d36d2d92af7",
+        "sku": "iphone_15",
+        "name": "iPhone 15",
+        "desc": "iPhone 15",
+        "price": "1299.99"
+    },
+    {
+        "id": "691769ba37026d36d2d92af8",
+        "sku": "pixel_8",
+        "name": "Pixel 8",
+        "desc": "Pixel 8",
+        "price": "399.99"
+    },
+    {
+        "id": "691769f737026d36d2d92af9",
+        "sku": "gelaxy_25",
+        "name": "Gelaxy_25",
+        "desc": "Gelaxy_25",
+        "price": "799.99"
+    },
+    {
+        "id": "69176a3e37026d36d2d92afa",
+        "sku": "mac_air_m3",
+        "name": "Mac air m3",
+        "desc": "Mac air m3",
+        "price": "1099.99"
+    },
+    {
+        "id": "69176a6e37026d36d2d92afb",
+        "sku": "ipad_18",
+        "name": "iPad_18",
+        "desc": "iPad_18",
+        "price": "1899.99"
+    },
+    {
+        "id": "6928bbcf935043c6f5baec77",
+        "sku": "iphone_12",
+        "name": "iPhone 12",
+        "desc": null,
+        "price": "1099.99"
+    }
+]
+
+data of order-service:
+{
+    "content": [
+        {
+            "id": 1,
+            "customerId": "1",
+            "orderNumber": "0f94ad5b-ac60-4c63-baed-e7c4f1434f65",
+            "sku": "iphone_15",
+            "quantity": 1,
+            "price": 999.99,
+            "amount": 999.99,
+            "createdAt": "2025-11-14T12:11:41",
+            "updatedAt": "2025-11-14T12:11:41"
+        },
+        {
+            "id": 2,
+            "customerId": "1",
+            "orderNumber": "dd1f0e69-37e1-4e41-8234-26b1116879c2",
+            "sku": "gelaxy_25",
+            "quantity": 3,
+            "price": 799.99,
+            "amount": 2399.97,
+            "createdAt": "2025-11-15T17:09:41",
+            "updatedAt": "2025-11-15T17:09:41"
+        },
+        {
+            "id": 3,
+            "customerId": "1",
+            "orderNumber": "a7645bed-21c1-4c7f-ad4d-b3396f02cd6a",
+            "sku": "mac_air_m_3",
+            "quantity": 1,
+            "price": 1299.99,
+            "amount": 1299.99,
+            "createdAt": "2025-11-15T22:30:55",
+            "updatedAt": "2025-11-15T22:30:55"
+        },
+        {
+            "id": 4,
+            "customerId": "1",
+            "orderNumber": "f202e58b-e459-49ee-b725-962c685d7260",
+            "sku": "mac_air_m_3",
+            "quantity": 1,
+            "price": 1299.99,
+            "amount": 1299.99,
+            "createdAt": "2025-11-16T11:27:06",
+            "updatedAt": "2025-11-16T11:27:06"
+        },
+        {
+            "id": 5,
+            "customerId": "1",
+            "orderNumber": "a56fc219-d92e-46e3-8d77-2ed664af437f",
+            "sku": "mac_air_m_3",
+            "quantity": 1,
+            "price": 1299.99,
+            "amount": 1299.99,
+            "createdAt": "2025-11-16T11:37:45",
+            "updatedAt": "2025-11-16T11:37:45"
+        },
+        {
+            "id": 6,
+            "customerId": "1",
+            "orderNumber": "5ab0215b-5661-45b7-8876-e34e14c49bf8",
+            "sku": "mac_air_m_3",
+            "quantity": 1,
+            "price": 1299.99,
+            "amount": 1299.99,
+            "createdAt": "2025-11-16T12:10:17",
+            "updatedAt": "2025-11-16T12:10:17"
+        },
+        {
+            "id": 7,
+            "customerId": "1",
+            "orderNumber": "3eb2f088-9b08-44dd-b6ef-9e3e157f2129",
+            "sku": "mac_air_m_3",
+            "quantity": 1,
+            "price": 1299.99,
+            "amount": 1299.99,
+            "createdAt": "2025-11-16T12:13:54",
+            "updatedAt": "2025-11-16T12:13:54"
+        },
+        {
+            "id": 8,
+            "customerId": "1",
+            "orderNumber": "5eb3efd4-3fed-4f90-884f-6aca340c1f18",
+            "sku": "mac_air_m_3",
+            "quantity": 1,
+            "price": 1299.99,
+            "amount": 1299.99,
+            "createdAt": "2025-11-16T13:55:15",
+            "updatedAt": "2025-11-16T13:55:15"
+        },
+        {
+            "id": 9,
+            "customerId": "1",
+            "orderNumber": "211b814c-95b5-4076-a872-f95d3c56be77",
+            "sku": "mac_air_m_3",
+            "quantity": 5,
+            "price": 1299.99,
+            "amount": 6499.95,
+            "createdAt": "2025-11-17T19:27:11",
+            "updatedAt": "2025-11-17T19:27:11"
+        },
+        {
+            "id": 10,
+            "customerId": "1",
+            "orderNumber": "d33a1a0a-9ba8-4624-b8a5-01793740011f",
+            "sku": "mac_air_m_3",
+            "quantity": 5,
+            "price": 1299.99,
+            "amount": 6499.95,
+            "createdAt": "2025-11-17T19:41:02",
+            "updatedAt": "2025-11-17T19:41:02"
+        }
+    ],
+    "pageable": {
+        "pageNumber": 0,
+        "pageSize": 20,
+        "sort": [
+            {
+                "direction": "ASC",
+                "property": "id",
+                "ignoreCase": false,
+                "nullHandling": "NATIVE",
+                "ascending": true,
+                "descending": false
+            }
+        ],
+        "offset": 0,
+        "unpaged": false,
+        "paged": true
+    },
+    "last": true,
+    "totalPages": 1,
+    "totalElements": 10,
+    "first": true,
+    "size": 20,
+    "number": 0,
+    "sort": [
+        {
+            "direction": "ASC",
+            "property": "id",
+            "ignoreCase": false,
+            "nullHandling": "NATIVE",
+            "ascending": true,
+            "descending": false
+        }
+    ],
+    "numberOfElements": 10,
+    "empty": false
+}
+
+data for inventory-data:
+{
+    "content": [
+        {
+            "id": 1,
+            "sku": "iphone_15",
+            "quantity": 1000,
+            "createdAt": "2025-11-14T10:31:50",
+            "updatedAt": "2025-11-14T10:31:50"
+        },
+        {
+            "id": 2,
+            "sku": "pixel_8",
+            "quantity": 1000,
+            "createdAt": "2025-11-14T10:32:01",
+            "updatedAt": "2025-11-14T10:32:01"
+        },
+        {
+            "id": 3,
+            "sku": "gelaxy_25",
+            "quantity": 1000,
+            "createdAt": "2025-11-14T10:32:09",
+            "updatedAt": "2025-11-14T10:32:09"
+        },
+        {
+            "id": 4,
+            "sku": "mac_air_m3",
+            "quantity": 1000,
+            "createdAt": "2025-11-14T10:32:21",
+            "updatedAt": "2025-11-14T10:32:21"
+        },
+        {
+            "id": 5,
+            "sku": "ipad_18",
+            "quantity": 1000,
+            "createdAt": "2025-11-14T10:32:32",
+            "updatedAt": "2025-11-14T10:32:32"
+        },
+        {
+            "id": 6,
+            "sku": "iphone_15",
+            "quantity": 1,
+            "createdAt": "2025-11-27T14:25:02",
+            "updatedAt": "2025-11-27T14:25:02"
+        },
+        {
+            "id": 7,
+            "sku": "iphone_11",
+            "quantity": 100000000,
+            "createdAt": "2025-11-27T14:28:56",
+            "updatedAt": "2025-11-27T14:28:56"
+        }
+    ],
+    "pageable": {
+        "pageNumber": 0,
+        "pageSize": 20,
+        "sort": {
+            "empty": false,
+            "unsorted": false,
+            "sorted": true
+        },
+        "offset": 0,
+        "paged": true,
+        "unpaged": false
+    },
+    "last": true,
+    "totalElements": 7,
+    "totalPages": 1,
+    "first": true,
+    "size": 20,
+    "number": 0,
+    "sort": {
+        "empty": false,
+        "unsorted": false,
+        "sorted": true
+    },
+    "numberOfElements": 7,
+    "empty": false
+}

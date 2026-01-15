@@ -1,0 +1,6 @@
+"id";"status";"name";"desc";"display_order";"is_active";"created_at";"updated_at"
+1;"ACTIVE";"active";"active customer";1;1;"2025-11-14 19:06:49";"2025-11-14 19:06:49"
+2;"PENDING";"pending";"pending customer";2;1;"2025-11-14 19:08:16";"2025-11-14 19:08:16"
+3;"INACTIVE";"inactive";"inactive customer";3;1;"2025-11-14 19:08:16";"2025-11-14 19:08:16"
+4;"SUSPENDED";"suspended";"suspended customer";4;1;"2025-11-14 19:08:16";"2025-11-14 19:08:16"
+5;"DELETED";"delete";"deleted customer";5;1;"2025-11-14 19:08:16";"2025-11-14 19:08:16"

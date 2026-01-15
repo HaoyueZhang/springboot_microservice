@@ -1,0 +1,11 @@
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/InventoryServiceApplication.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/configuration/ObservationConfig.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/configuration/OpenAPIConfig.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/controller/InventoryController.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/dto/CreateInventoryRequest.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/dto/InventoryResponse.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/dto/ListInventoryResponse.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/entity/Inventory.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/mapper/InventoryMapper.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/repository/InventoryRepository.java
+/Users/haoyuezhang/Projects/springboot_microservices/inventory-service/src/main/java/com/jayne/explore/sping/inventoryservice/service/InventoryService.java

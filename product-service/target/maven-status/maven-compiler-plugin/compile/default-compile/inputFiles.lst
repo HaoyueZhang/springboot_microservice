@@ -1,0 +1,9 @@
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/ProductServiceApplication.java
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/config/ObservationConfig.java
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/config/OpenAPIConfig.java
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/controller/ProductController.java
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/dto/ProductRequest.java
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/dto/ProductResponse.java
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/entity/Product.java
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/repository/ProductRepository.java
+/Users/haoyuezhang/Projects/springboot_microservices/product-service/src/main/java/com/jayne/explore/sping/productservice/service/ProductService.java

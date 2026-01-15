@@ -1,0 +1,67 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api-gateway
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: api-gateway
+  template:
+    metadata:
+      labels:
+        app: api-gateway
+    spec:
+      containers:
+        - name: api-gateway
+          image: dockerjhzhang/api-gateway:latest
+          ports:
+            - containerPort: 8089
+          # FIX: Adding resources prevents the memory-calculator error
+          resources:
+            limits:
+              memory: "1Gi"  # Gives the JVM enough room to breathe
+          env:
+            # 1. Internal URL: Used by Gateway to verify signatures inside the cluster
+            - name: SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_JWK-SET-URI
+              value: "http://keycloak:8081/realms/springboot-microservices-realm/protocol/openid-connect/certs"
+            # 2. External String: Must match the 'iss' field in the token your browser gets
+            - name: SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER-URI
+              value: "http://localhost:8081/realms/springboot-microservices-realm"
+            - name: LOKI_URL
+              valueFrom:
+                configMapKeyRef:
+                  key: LOKI_URL
+                  name: common-config
+            - name: MANAGEMENT_ZIPKIN_TRACING_ENDPOINT
+              valueFrom:
+                configMapKeyRef:
+                  key: MANAGEMENT_ZIPKIN_TRACING_ENDPOINT
+                  name: common-config
+            - name: PRODUCT_SERVICE_URL
+              valueFrom:
+                configMapKeyRef:
+                  key: PRODUCT_SERVICE_URL
+                  name: common-config
+            - name: ORDER_SERVICE_URL
+              valueFrom:
+                configMapKeyRef:
+                  key: ORDER_SERVICE_URL
+                  name: common-config
+            - name: INVENTORY_SERVICE_URL
+              valueFrom:
+                configMapKeyRef:
+                  key: INVENTORY_SERVICE_URL
+                  name: common-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api-gateway
+spec:
+  selector:
+    app: api-gateway
+  ports:
+    - protocol: TCP
+      port: 8089
+      targetPort: 8089
